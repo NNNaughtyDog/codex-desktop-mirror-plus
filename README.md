@@ -13,6 +13,8 @@
 
 > 非官方项目。本项目不隶属于 OpenAI 或 Microsoft，不破解、不修改、不重打包安装器，只镜像官方 Microsoft CDN 下发的 MSIX 文件并发布校验信息。
 
+找不到旧对话时，可以用 [拾页 · Codex 本地会话阅读器](https://github.com/NNNaughtyDog/codex-session-shelf#readme) 在本机搜索仍保留的记录，免费导出 Markdown。
+
 ## 为什么 Releases 没有立刻更新
 
 代码推送到 GitHub 不等于 Release 已经生成。Release 需要 GitHub Actions 跑完同步流程后才会出现。
